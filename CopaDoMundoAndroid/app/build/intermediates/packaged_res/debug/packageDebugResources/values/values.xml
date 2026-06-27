@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="blue_screen">#4646B8</color>
+    <color name="green_screen">#45B945</color>
+    <color name="yellow_screen">#FFFF00</color>
+    <string name="app_name">Copa do Mundo</string>
+    <style name="AppTheme" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">#303030</item>
+        <item name="android:navigationBarColor">#303030</item>
+        <item name="android:colorAccent">#303030</item>
+    </style>
+</resources>

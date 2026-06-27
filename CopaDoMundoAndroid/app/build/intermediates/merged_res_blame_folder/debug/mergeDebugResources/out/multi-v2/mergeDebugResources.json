@@ -1,0 +1,62 @@
+{
+    "logs": [
+        {
+            "outputFile": "br.edu.ufam.copadomundo.app-debug-4:/values_values.arsc.flat",
+            "map": [
+                {
+                    "source": "C:\\Users\\efman\\Music\\CopaDoMundoAndroid\\app\\src\\main\\res\\values\\strings.xml",
+                    "from": {
+                        "startLines": "1",
+                        "startColumns": "4",
+                        "startOffsets": "16",
+                        "endColumns": "50",
+                        "endOffsets": "62"
+                    },
+                    "to": {
+                        "startLines": "5",
+                        "startColumns": "4",
+                        "startOffsets": "196",
+                        "endColumns": "50",
+                        "endOffsets": "242"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\efman\\Music\\CopaDoMundoAndroid\\app\\src\\main\\res\\values\\styles.xml",
+                    "from": {
+                        "startLines": "1",
+                        "startColumns": "4",
+                        "startOffsets": "16",
+                        "endLines": "7",
+                        "endColumns": "12",
+                        "endOffsets": "401"
+                    },
+                    "to": {
+                        "startLines": "6",
+                        "startColumns": "4",
+                        "startOffsets": "247",
+                        "endLines": "12",
+                        "endColumns": "12",
+                        "endOffsets": "632"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\efman\\Music\\CopaDoMundoAndroid\\app\\src\\main\\res\\values\\colors.xml",
+                    "from": {
+                        "startLines": "3,2,1",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "111,64,16",
+                        "endColumns": "45,46,47",
+                        "endOffsets": "152,106,59"
+                    },
+                    "to": {
+                        "startLines": "2,3,4",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "55,101,148",
+                        "endColumns": "45,46,47",
+                        "endOffsets": "96,143,191"
+                    }
+                }
+            ]
+        }
+    ]
+}

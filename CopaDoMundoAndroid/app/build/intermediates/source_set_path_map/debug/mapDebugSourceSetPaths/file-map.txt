@@ -1,0 +1,8 @@
+br.edu.ufam.copadomundo.app-pngs-0 C:\Users\efman\Music\CopaDoMundoAndroid\app\build\generated\res\pngs\debug
+br.edu.ufam.copadomundo.app-resValues-1 C:\Users\efman\Music\CopaDoMundoAndroid\app\build\generated\res\resValues\debug
+br.edu.ufam.copadomundo.app-updated_navigation_xml-2 C:\Users\efman\Music\CopaDoMundoAndroid\app\build\generated\updated_navigation_xml\debug
+br.edu.ufam.copadomundo.app-packageDebugResources-3 C:\Users\efman\Music\CopaDoMundoAndroid\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+br.edu.ufam.copadomundo.app-packageDebugResources-4 C:\Users\efman\Music\CopaDoMundoAndroid\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+br.edu.ufam.copadomundo.app-debug-5 C:\Users\efman\Music\CopaDoMundoAndroid\app\build\intermediates\merged_res\debug\mergeDebugResources
+br.edu.ufam.copadomundo.app-debug-6 C:\Users\efman\Music\CopaDoMundoAndroid\app\src\debug\res
+br.edu.ufam.copadomundo.app-main-7 C:\Users\efman\Music\CopaDoMundoAndroid\app\src\main\res

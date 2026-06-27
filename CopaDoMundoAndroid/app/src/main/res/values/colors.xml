@@ -1,0 +1,5 @@
+<resources>
+    <color name="yellow_screen">#FFFF00</color>
+    <color name="green_screen">#45B945</color>
+    <color name="blue_screen">#4646B8</color>
+</resources>

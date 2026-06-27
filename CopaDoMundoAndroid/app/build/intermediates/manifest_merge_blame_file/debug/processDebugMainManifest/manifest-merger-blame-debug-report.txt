@@ -1,0 +1,52 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="br.edu.ufam.copadomundo"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="23"
+9        android:targetSdkVersion="35" />
+10
+11    <application
+11-->C:\Users\efman\Music\CopaDoMundoAndroid\app\src\main\AndroidManifest.xml:2:5-18:19
+12        android:allowBackup="true"
+12-->C:\Users\efman\Music\CopaDoMundoAndroid\app\src\main\AndroidManifest.xml:3:9-35
+13        android:debuggable="true"
+14        android:extractNativeLibs="false"
+15        android:label="@string/app_name"
+15-->C:\Users\efman\Music\CopaDoMundoAndroid\app\src\main\AndroidManifest.xml:4:9-41
+16        android:supportsRtl="true"
+16-->C:\Users\efman\Music\CopaDoMundoAndroid\app\src\main\AndroidManifest.xml:5:9-35
+17        android:testOnly="true"
+18        android:theme="@style/AppTheme" >
+18-->C:\Users\efman\Music\CopaDoMundoAndroid\app\src\main\AndroidManifest.xml:6:9-40
+19        <activity android:name="br.edu.ufam.copadomundo.ListActivity" />
+19-->C:\Users\efman\Music\CopaDoMundoAndroid\app\src\main\AndroidManifest.xml:7:9-50
+19-->C:\Users\efman\Music\CopaDoMundoAndroid\app\src\main\AndroidManifest.xml:7:19-47
+20        <activity android:name="br.edu.ufam.copadomundo.FormActivity" />
+20-->C:\Users\efman\Music\CopaDoMundoAndroid\app\src\main\AndroidManifest.xml:8:9-50
+20-->C:\Users\efman\Music\CopaDoMundoAndroid\app\src\main\AndroidManifest.xml:8:19-47
+21        <activity android:name="br.edu.ufam.copadomundo.EntityMenuActivity" />
+21-->C:\Users\efman\Music\CopaDoMundoAndroid\app\src\main\AndroidManifest.xml:9:9-56
+21-->C:\Users\efman\Music\CopaDoMundoAndroid\app\src\main\AndroidManifest.xml:9:19-53
+22        <activity
+22-->C:\Users\efman\Music\CopaDoMundoAndroid\app\src\main\AndroidManifest.xml:10:9-17:20
+23            android:name="br.edu.ufam.copadomundo.MainActivity"
+23-->C:\Users\efman\Music\CopaDoMundoAndroid\app\src\main\AndroidManifest.xml:11:13-41
+24            android:exported="true" >
+24-->C:\Users\efman\Music\CopaDoMundoAndroid\app\src\main\AndroidManifest.xml:12:13-36
+25            <intent-filter>
+25-->C:\Users\efman\Music\CopaDoMundoAndroid\app\src\main\AndroidManifest.xml:13:13-16:29
+26                <action android:name="android.intent.action.MAIN" />
+26-->C:\Users\efman\Music\CopaDoMundoAndroid\app\src\main\AndroidManifest.xml:14:17-69
+26-->C:\Users\efman\Music\CopaDoMundoAndroid\app\src\main\AndroidManifest.xml:14:25-66
+27
+28                <category android:name="android.intent.category.LAUNCHER" />
+28-->C:\Users\efman\Music\CopaDoMundoAndroid\app\src\main\AndroidManifest.xml:15:17-77
+28-->C:\Users\efman\Music\CopaDoMundoAndroid\app\src\main\AndroidManifest.xml:15:27-74
+29            </intent-filter>
+30        </activity>
+31    </application>
+32
+33</manifest>
